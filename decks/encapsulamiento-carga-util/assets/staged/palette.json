@@ -1,0 +1,12 @@
+{
+  "topic": "general presentation",
+  "palette_id": "space_mission_v1",
+  "palette_key": "enterprise_graphite_v1",
+  "palette": {
+    "dominant": "07111F",
+    "support": "102443",
+    "accent": "6FE7FF",
+    "neutral": "EAF1FA"
+  },
+  "matched_keywords": []
+}

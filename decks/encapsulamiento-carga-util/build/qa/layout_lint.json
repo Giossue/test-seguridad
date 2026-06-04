@@ -1,0 +1,103 @@
+{
+  "input": "/home/giossue/Documentos/tunel-encaosulamiento/decks/encapsulamiento-carga-util/build/encapsulamiento-de-la-carga-til-en-modo-t-nel.pptx",
+  "style_preset": "midnight-neon",
+  "renderer_detected": "pptxgenjs",
+  "summary": {
+    "slide_count": 8,
+    "violation_count": 0,
+    "error_count": 0,
+    "warning_count": 0,
+    "density_score_by_slide": [
+      {
+        "slide_index": 0,
+        "density_score": 0.4916
+      },
+      {
+        "slide_index": 1,
+        "density_score": 0.7893
+      },
+      {
+        "slide_index": 2,
+        "density_score": 0.8423
+      },
+      {
+        "slide_index": 3,
+        "density_score": 0.6539
+      },
+      {
+        "slide_index": 4,
+        "density_score": 0.5415
+      },
+      {
+        "slide_index": 5,
+        "density_score": 0.8799
+      },
+      {
+        "slide_index": 6,
+        "density_score": 0.7381
+      },
+      {
+        "slide_index": 7,
+        "density_score": 0.8704
+      }
+    ]
+  },
+  "slides": [
+    {
+      "slide_index": 0,
+      "slide_type": "title",
+      "violations": [],
+      "density_score": 0.4916,
+      "empty_ratio": 0.5084
+    },
+    {
+      "slide_index": 1,
+      "slide_type": "content",
+      "violations": [],
+      "density_score": 0.7893,
+      "empty_ratio": 0.2107
+    },
+    {
+      "slide_index": 2,
+      "slide_type": "content",
+      "violations": [],
+      "density_score": 0.8423,
+      "empty_ratio": 0.1577
+    },
+    {
+      "slide_index": 3,
+      "slide_type": "content",
+      "violations": [],
+      "density_score": 0.6539,
+      "empty_ratio": 0.3461
+    },
+    {
+      "slide_index": 4,
+      "slide_type": "content",
+      "violations": [],
+      "density_score": 0.5415,
+      "empty_ratio": 0.4585
+    },
+    {
+      "slide_index": 5,
+      "slide_type": "content",
+      "violations": [],
+      "density_score": 0.8799,
+      "empty_ratio": 0.1201
+    },
+    {
+      "slide_index": 6,
+      "slide_type": "content",
+      "violations": [],
+      "density_score": 0.7381,
+      "empty_ratio": 0.2619
+    },
+    {
+      "slide_index": 7,
+      "slide_type": "content",
+      "violations": [],
+      "density_score": 0.8704,
+      "empty_ratio": 0.1296
+    }
+  ]
+}

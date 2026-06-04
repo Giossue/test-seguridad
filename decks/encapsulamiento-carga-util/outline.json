@@ -1,0 +1,290 @@
+{
+  "title": "Encapsulamiento de la carga útil en Modo Túnel",
+  "subtitle": "Carga útil, envoltura externa y recuperación en destino",
+  "deck_style": {
+    "font_pair": "clean_modern_v1",
+    "visual_density": "medium",
+    "emoji_mode": "none",
+    "header_mode": "eyebrow",
+    "title_layout": "command-center",
+    "title_motif": "network",
+    "timeline_mode": "bands",
+    "footer_mode": "source-line",
+    "summary_callout_mode": "lab-box",
+    "footer_page_numbers": true
+  },
+  "slides": [
+    {
+      "type": "title",
+      "title": "Encapsulamiento de la carga útil en Modo Túnel",
+      "subtitle": "Cómo un paquete original se envuelve, viaja por el túnel y se recupera en destino",
+      "notes": "Abrir delimitando el tema: no se explicará una implementación ni un sistema; se explicará el concepto general de encapsular la carga útil en modo túnel.",
+      "footer": "Tema general · Enfoque: encapsulamiento de carga útil"
+    },
+    {
+      "type": "content",
+      "variant": "split",
+      "slide_intent": "message",
+      "visual_intent": "comparison",
+      "title": "¿Qué es la carga útil?",
+      "subtitle": "La información principal que se desea transportar",
+      "body": "En una comunicación, la carga útil es el contenido que realmente importa: los datos que el emisor quiere entregar al receptor.",
+      "bullets": [
+        "Puede representar un mensaje, una solicitud, un archivo o datos de una aplicación.",
+        "No es la envoltura de transporte: es el contenido que viaja dentro.",
+        "En modo túnel, esa carga queda contenida dentro de un paquete original."
+      ],
+      "highlights": [
+        "Carga útil = contenido principal",
+        "Encapsular = envolver para transportar",
+        "El foco está en el contenido y sus capas",
+        "La explicación se mantiene conceptual"
+      ],
+      "notes": "Explicar con una analogía: la carga útil es como el documento dentro de un sobre; el sobre puede cambiar, pero el documento es el contenido central.",
+      "sources": [
+        "Material de clase — Encapsulamiento de carga útil en modo túnel"
+      ]
+    },
+    {
+      "type": "content",
+      "variant": "cards-3",
+      "slide_intent": "message",
+      "visual_intent": "hero",
+      "title": "Modo Túnel: idea general",
+      "subtitle": "El paquete original viaja dentro de una nueva envoltura externa",
+      "cards": [
+        {
+          "title": "Origen",
+          "body": "El emisor prepara el paquete original con su cabecera y su carga útil.",
+          "accent": "accent_primary"
+        },
+        {
+          "title": "Túnel",
+          "body": "El paquete original se coloca dentro de una envoltura externa para atravesar el trayecto.",
+          "accent": "accent_secondary"
+        },
+        {
+          "title": "Destino",
+          "body": "El receptor retira la envoltura y vuelve a trabajar con el paquete original.",
+          "accent": "accent_primary"
+        }
+      ],
+      "notes": "Usar la secuencia origen-túnel-destino. Remarcar que el paquete original no desaparece: queda contenido dentro de una nueva envoltura durante el tránsito.",
+      "sources": [
+        "Material de clase — Encapsulamiento de carga útil en modo túnel"
+      ],
+      "assets": {
+        "icons": [
+          "lu:LuPackage",
+          "lu:LuRoute",
+          "lu:LuCircleCheck"
+        ]
+      }
+    },
+    {
+      "type": "content",
+      "variant": "comparison-2col",
+      "slide_intent": "mechanism",
+      "visual_intent": "comparison",
+      "title": "Antes del encapsulamiento",
+      "subtitle": "El paquete original aún no ha sido envuelto",
+      "left": {
+        "title": "Cabecera original",
+        "body": [
+          "Describe el paquete desde la perspectiva original.",
+          "Acompaña a los datos antes de entrar al túnel.",
+          "Permanece como parte del contenido interno."
+        ]
+      },
+      "right": {
+        "title": "Carga útil",
+        "body": [
+          "Contiene la información principal que se desea enviar.",
+          "Viaja junto con la cabecera original.",
+          "Será conservada dentro de la nueva estructura."
+        ]
+      },
+      "verdict": "Representación conceptual: [Cabecera original] + [Carga útil].",
+      "notes": "Esta diapositiva fija la estructura base. Antes de encapsular, solo observamos el paquete original compuesto por cabecera original y contenido.",
+      "sources": [
+        "Material de clase — Encapsulamiento de carga útil en modo túnel"
+      ]
+    },
+    {
+      "type": "content",
+      "variant": "table",
+      "slide_intent": "mechanism",
+      "visual_intent": "data",
+      "title": "Después del encapsulamiento",
+      "subtitle": "Una nueva envoltura externa contiene al paquete original",
+      "table": {
+        "headers": [
+          "Capa conceptual",
+          "Qué representa",
+          "Función en el túnel"
+        ],
+        "rows": [
+          [
+            "Cabecera externa",
+            "Nueva información de transporte",
+            "Permite llevar el paquete encapsulado por el trayecto"
+          ],
+          [
+            "Paquete original",
+            "Cabecera original + carga útil",
+            "Permanece contenido dentro de la envoltura"
+          ],
+          [
+            "Carga útil",
+            "Datos principales",
+            "Viajan dentro del paquete original"
+          ],
+          [
+            "Cierre visual",
+            "Fin de la envoltura",
+            "Marca que la estructura encapsulada termina"
+          ]
+        ],
+        "column_weights": [
+          0.24,
+          0.34,
+          0.42
+        ],
+        "caption": "Lectura visual: [Cabecera externa] + [Paquete original: cabecera original + carga útil]."
+      },
+      "cell_styles": {
+        "0,0": {
+          "fill": "#22D3EE",
+          "color": "#030712",
+          "bold": true
+        },
+        "1,0": {
+          "fill": "#F43F5E",
+          "color": "#FFFFFF",
+          "bold": true
+        },
+        "2,0": {
+          "fill": "#F59E0B",
+          "color": "#030712",
+          "bold": true
+        }
+      },
+      "notes": "Explicar por capas: primero aparece la envoltura externa; dentro se conserva el paquete original; dentro de ese paquete está la carga útil.",
+      "sources": [
+        "Material de clase — Encapsulamiento de carga útil en modo túnel"
+      ],
+      "caption": "Lectura visual: [Cabecera externa] + [Paquete original: cabecera original + carga útil]."
+    },
+    {
+      "type": "content",
+      "variant": "timeline",
+      "slide_intent": "process",
+      "visual_intent": "timeline",
+      "title": "Proceso de encapsulamiento",
+      "subtitle": "De la carga útil al paquete encapsulado",
+      "milestones": [
+        {
+          "label": "1",
+          "title": "Identificar",
+          "body": "Se reconoce la carga útil que debe transportarse."
+        },
+        {
+          "label": "2",
+          "title": "Conservar",
+          "body": "El paquete original se mantiene como contenido interno."
+        },
+        {
+          "label": "3",
+          "title": "Envolver",
+          "body": "Se agrega una nueva estructura externa para el tránsito."
+        },
+        {
+          "label": "4",
+          "title": "Transportar",
+          "body": "El paquete encapsulado atraviesa el túnel hacia el destino."
+        },
+        {
+          "label": "5",
+          "title": "Recuperar",
+          "body": "El extremo receptor retira la envoltura y accede al contenido."
+        }
+      ],
+      "summary_callout": "La carga útil no viaja sola: viaja contenida dentro del paquete original y su nueva envoltura externa.",
+      "notes": "Narrar los cinco pasos en orden. Evitar entrar en mecanismos avanzados: el objetivo es entender la transformación visual del paquete.",
+      "sources": [
+        "Material de clase — Encapsulamiento de carga útil en modo túnel"
+      ],
+      "assets": {
+        "icons": [
+          "lu:LuSearch",
+          "lu:LuArchive",
+          "lu:LuBox",
+          "lu:LuSend",
+          "lu:LuUndo2"
+        ]
+      }
+    },
+    {
+      "type": "content",
+      "variant": "split",
+      "slide_intent": "process",
+      "visual_intent": "comparison",
+      "title": "Desencapsulamiento",
+      "subtitle": "El receptor invierte el proceso para recuperar el contenido",
+      "body": "Al llegar al extremo receptor, la estructura externa deja de ser necesaria. Se retira la envoltura y el paquete original vuelve a quedar disponible.",
+      "bullets": [
+        "El paquete encapsulado llega al destino del túnel.",
+        "Se separa la envoltura externa.",
+        "Se recupera el paquete original.",
+        "La carga útil queda disponible para ser procesada."
+      ],
+      "highlights": [
+        "Paquete encapsulado",
+        "Retirar envoltura",
+        "Paquete original",
+        "Carga útil recuperada"
+      ],
+      "notes": "Explicar que es el camino inverso del encapsulamiento. La envoltura externa cumple su papel durante el tránsito y luego se retira.",
+      "sources": [
+        "Material de clase — Encapsulamiento de carga útil en modo túnel"
+      ]
+    },
+    {
+      "type": "content",
+      "variant": "cards-3",
+      "slide_intent": "implication",
+      "visual_intent": "comparison",
+      "title": "Importancia del encapsulamiento",
+      "subtitle": "Por qué la envoltura externa facilita el transporte",
+      "promote_card": 1,
+      "cards": [
+        {
+          "title": "Organiza el contenido",
+          "body": "Distingue entre lo que se quiere transportar y la estructura usada para llevarlo.",
+          "accent": "accent_primary"
+        },
+        {
+          "title": "Permite el tránsito por túnel",
+          "body": "El paquete original viaja contenido dentro de una nueva envoltura externa, adecuada para el trayecto.",
+          "accent": "accent_secondary"
+        },
+        {
+          "title": "Facilita la recuperación",
+          "body": "Al final del trayecto, el receptor retira la envoltura y accede nuevamente a la carga útil original.",
+          "accent": "accent_primary"
+        }
+      ],
+      "notes": "Cerrar destacando tres ideas: organización, transporte y recuperación. La frase final puede usarse como conclusión de la exposición.",
+      "sources": [
+        "Material de clase — Encapsulamiento de carga útil en modo túnel"
+      ],
+      "assets": {
+        "icons": [
+          "lu:LuLayers",
+          "lu:LuRoute",
+          "lu:LuPackageOpen"
+        ]
+      }
+    }
+  ]
+}

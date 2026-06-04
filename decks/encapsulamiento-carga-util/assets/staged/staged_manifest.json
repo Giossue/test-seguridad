@@ -1,0 +1,22 @@
+{
+  "workspace_assets_version": 1,
+  "topic": "general presentation",
+  "palette_path": "/home/giossue/Documentos/tunel-encaosulamiento/decks/encapsulamiento-carga-util/assets/staged/palette.json",
+  "palette": {
+    "topic": "general presentation",
+    "palette_id": "space_mission_v1",
+    "palette_key": "enterprise_graphite_v1",
+    "palette": {
+      "dominant": "07111F",
+      "support": "102443",
+      "accent": "6FE7FF",
+      "neutral": "EAF1FA"
+    },
+    "matched_keywords": []
+  },
+  "images": [],
+  "backgrounds": [],
+  "charts": [],
+  "generated_images": [],
+  "attribution_csv": "/home/giossue/Documentos/tunel-encaosulamiento/decks/encapsulamiento-carga-util/assets/attribution.csv"
+}

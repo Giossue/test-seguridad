@@ -1,0 +1,55 @@
+{
+  "topic": "Encapsulamiento de la carga útil en Modo Túnel",
+  "content_maturity": "technical/educational",
+  "audience_posture": "students/learners",
+  "emotional_register": "trustworthy",
+  "format_promise": "Una explicación académica, visual y contenida sobre cómo la carga útil queda envuelta, transportada y recuperada en modo túnel. Debe parecer una clase técnica clara, no una demostración de software.",
+  "anti_format": [
+    "capturas de sistemas o código",
+    "temas de administración avanzada de seguridad",
+    "texto denso sin diagramas",
+    "grillas repetidas de tarjetas"
+  ],
+  "canvas_and_grid": {
+    "aspect": "16:9",
+    "margin_x_in": 0.68,
+    "footer_reserve_in": 0.32,
+    "header_policy": "títulos medidos con subtítulo breve; el cuerpo inicia debajo del bloque de encabezado"
+  },
+  "title_page_concept": {
+    "chosen_archetype": "command-center",
+    "dominant_element": "Una metáfora visual de túnel: una carga útil encerrada dentro de una envoltura luminosa.",
+    "supporting_element": "Subtítulo que delimita el alcance: carga útil, envoltura externa y recuperación.",
+    "why_this_could_only_be_this_deck": "El diseño por capas refleja directamente la idea de envolver un paquete original para transportarlo por un túnel."
+  },
+  "structure_strategy": {
+    "primary_scaffold": "explicación progresiva: definición, idea general, antes, después, proceso, reverso, utilidad, resumen",
+    "repeated_elements": [
+      "metáfora de capas",
+      "flechas de transformación",
+      "footer académico con énfasis en alcance conceptual"
+    ],
+    "allowed_variations": [
+      "split",
+      "comparison-2col",
+      "timeline",
+      "table",
+      "cards-3",
+      "standard"
+    ],
+    "container_policy": "Usar contenedores solo para representar paquetes, capas y etapas; evitar tarjetas decorativas sin función.",
+    "rhythm_break_plan": "Usar una línea de proceso en la diapositiva 5 y una síntesis visual en la diapositiva 8."
+  },
+  "design_dna": "custom",
+  "renderer_treatments": {
+    "header_mode": "eyebrow",
+    "title_layout": "command-center",
+    "title_motif": "network",
+    "section_motif": "none",
+    "timeline_mode": "bands",
+    "matrix_mode": "open-quadrants",
+    "stats_mode": "feature-left",
+    "footer_mode": "source-line",
+    "summary_callout_mode": "lab-box"
+  }
+}

@@ -1,0 +1,113 @@
+/*
+¿QUÉ ES EL MODO TÚNEL?
+En Modo Túnel, TODO el paquete IP original (cabecera + datos) es encapsulado dentro de un nuevo paquete IP.
+El paquete viaja entre gateways, no entre los hosts finales directamente.
+
+¿QUÉ ES LA CARGA ÚTIL (PAYLOAD)?
+Es el mensaje o dato que queremos transmitir de forma segura. En este simulador: los datos de la transferencia bancaria.
+
+¿QUÉ REPRESENTA EL ENCAPSULAMIENTO?
+Es el proceso de envolver el paquete original con nuevas capas: IP exterior → capa de encapsulamiento → IP original → payload protegido → cierre visual.
+*/
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    :root {
+        --background: 210 42% 97%;
+        --foreground: 220 32% 16%;
+        --card: 0 0% 100%;
+        --card-foreground: 220 32% 16%;
+        --popover: 0 0% 100%;
+        --popover-foreground: 220 32% 16%;
+        --primary: 195 82% 42%;
+        --primary-foreground: 0 0% 100%;
+        --secondary: 210 35% 93%;
+        --secondary-foreground: 220 25% 18%;
+        --muted: 210 35% 94%;
+        --muted-foreground: 220 14% 45%;
+        --accent: 195 70% 88%;
+        --accent-foreground: 195 85% 25%;
+        --destructive: 0 72% 46%;
+        --destructive-foreground: 0 0% 100%;
+        --border: 214 28% 84%;
+        --input: 214 28% 84%;
+        --ring: 195 82% 42%;
+        --radius: 1rem;
+
+        --tunnel-bg: 210 42% 97%;
+        --tunnel-surface: 0 0% 100%;
+        --tunnel-border: 214 32% 84%;
+        --tunnel-accent: 195 82% 42%;
+        --tunnel-secure: 145 60% 38%;
+        --tunnel-packet: 42 90% 48%;
+        --tunnel-text: 220 32% 16%;
+        --tunnel-muted: 220 12% 46%;
+    }
+
+    .dark {
+        --background: 210 42% 97%;
+        --foreground: 220 32% 16%;
+        --card: 0 0% 100%;
+        --card-foreground: 220 32% 16%;
+        --popover: 0 0% 100%;
+        --popover-foreground: 220 32% 16%;
+        --primary: 195 82% 42%;
+        --primary-foreground: 0 0% 100%;
+        --secondary: 210 35% 93%;
+        --secondary-foreground: 220 25% 18%;
+        --muted: 210 35% 94%;
+        --muted-foreground: 220 14% 45%;
+        --accent: 195 70% 88%;
+        --accent-foreground: 195 85% 25%;
+        --destructive: 0 72% 46%;
+        --destructive-foreground: 0 0% 100%;
+        --border: 214 28% 84%;
+        --input: 214 28% 84%;
+        --ring: 195 82% 42%;
+    }
+
+    * {
+        @apply border-border;
+    }
+
+    html {
+        color-scheme: light;
+        scroll-behavior: smooth;
+    }
+
+    body {
+        @apply min-h-screen overflow-x-hidden bg-tunnel-bg font-sans text-tunnel-text antialiased;
+        background: hsl(var(--tunnel-bg));
+    }
+
+    #root {
+        min-height: 100vh;
+    }
+
+    ::selection {
+        background: hsl(var(--tunnel-accent) / 0.25);
+        color: hsl(var(--tunnel-text));
+    }
+}
+
+@layer utilities {
+    .banking-grid {
+        background-image:
+            linear-gradient(
+                hsl(var(--tunnel-accent) / 0.1) 1px,
+                transparent 1px
+            ),
+            linear-gradient(
+                90deg,
+                hsl(var(--tunnel-accent) / 0.1) 1px,
+                transparent 1px
+            );
+        background-size: 34px 34px;
+    }
+
+    .mono-data {
+        @apply font-mono tabular-nums tracking-tight;
+    }
+}

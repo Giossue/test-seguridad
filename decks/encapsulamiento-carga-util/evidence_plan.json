@@ -1,0 +1,92 @@
+{
+  "topic": "Encapsulamiento de la carga útil en Modo Túnel",
+  "source_policy": "Contenido conceptual basado en material de clase; no se usan estadísticas ni afirmaciones externas que requieran cifras.",
+  "items": [
+    {
+      "id": "ev1",
+      "claim": "La carga útil es la información principal que se desea transportar.",
+      "value": "conceptual",
+      "unit": "",
+      "date_or_period": "Clase actual",
+      "source_title": "Material de clase",
+      "source_url": "",
+      "source_note": "Definición operativa para exposición académica",
+      "used_on_slides": ["s2"],
+      "visual_use": "bullet"
+    },
+    {
+      "id": "ev2",
+      "claim": "En modo túnel, el paquete original queda contenido dentro de una envoltura externa.",
+      "value": "conceptual",
+      "unit": "",
+      "date_or_period": "Clase actual",
+      "source_title": "Material de clase",
+      "source_url": "",
+      "source_note": "Idea general de modo túnel",
+      "used_on_slides": ["s3"],
+      "visual_use": "bullet"
+    },
+    {
+      "id": "ev3",
+      "claim": "Antes de encapsular, el paquete conceptual contiene cabecera original y carga útil.",
+      "value": "conceptual",
+      "unit": "",
+      "date_or_period": "Clase actual",
+      "source_title": "Material de clase",
+      "source_url": "",
+      "source_note": "Estructura base antes de envolver",
+      "used_on_slides": ["s4"],
+      "visual_use": "bullet"
+    },
+    {
+      "id": "ev4",
+      "claim": "Después de encapsular, una cabecera externa permite transportar el paquete original dentro del túnel.",
+      "value": "conceptual",
+      "unit": "",
+      "date_or_period": "Clase actual",
+      "source_title": "Material de clase",
+      "source_url": "",
+      "source_note": "Estructura posterior al encapsulamiento",
+      "used_on_slides": ["s5"],
+      "visual_use": "table"
+    },
+    {
+      "id": "ev5",
+      "claim": "El proceso puede explicarse como identificación de carga, conservación del paquete, envoltura externa, transporte y recuperación.",
+      "value": "5",
+      "unit": "pasos",
+      "date_or_period": "Clase actual",
+      "source_title": "Material de clase",
+      "source_url": "",
+      "source_note": "Secuencia didáctica del tema",
+      "used_on_slides": ["s6"],
+      "visual_use": "timeline"
+    },
+    {
+      "id": "ev6",
+      "claim": "El desencapsulamiento retira la envoltura externa para recuperar el paquete original y la carga útil.",
+      "value": "conceptual",
+      "unit": "",
+      "date_or_period": "Clase actual",
+      "source_title": "Material de clase",
+      "source_url": "",
+      "source_note": "Proceso inverso",
+      "used_on_slides": ["s7"],
+      "visual_use": "bullet"
+    },
+    {
+      "id": "ev7",
+      "claim": "La utilidad del encapsulamiento está en transportar el contenido dentro de una estructura controlada y recuperable.",
+      "value": "conceptual",
+      "unit": "",
+      "date_or_period": "Clase actual",
+      "source_title": "Material de clase",
+      "source_url": "",
+      "source_note": "Cierre conceptual",
+      "used_on_slides": ["s8"],
+      "visual_use": "bullet"
+    }
+  ],
+  "chart_candidates": [],
+  "open_questions": []
+}

@@ -1,0 +1,102 @@
+{
+  "topic": "Encapsulamiento de la carga útil en Modo Túnel",
+  "audience": "Estudiantes universitarios de redes y seguridad informática en una clase introductoria sobre modo túnel.",
+  "objective": "Explicar de forma general y visual cómo una carga útil queda contenida dentro de una nueva envoltura externa y cómo se recupera al llegar al destino.",
+  "thesis": "El modo túnel permite transportar un paquete original dentro de una nueva envoltura externa: el punto central es entender la relación entre carga útil, paquete original, encapsulamiento y recuperación.",
+  "narrative_arc": [
+    {
+      "act": "apertura",
+      "purpose": "Definir el concepto base y delimitar el alcance.",
+      "slides": ["s1", "s2"]
+    },
+    {
+      "act": "mecanismo",
+      "purpose": "Comparar el paquete antes y después de ser envuelto.",
+      "slides": ["s3", "s4", "s5"]
+    },
+    {
+      "act": "recuperación e importancia",
+      "purpose": "Explicar el proceso inverso y cerrar con utilidad conceptual.",
+      "slides": ["s6", "s7", "s8"]
+    }
+  ],
+  "slide_plan": [
+    {
+      "slide_id": "s1",
+      "role": "title",
+      "message": "El tema se centra en la carga útil y su envoltura en modo túnel.",
+      "variant": "title",
+      "visual_strategy": "network_motif",
+      "evidence_needs": [],
+      "asset_needs": []
+    },
+    {
+      "slide_id": "s2",
+      "role": "context",
+      "message": "La carga útil es la información principal; encapsular es envolverla para transportarla.",
+      "variant": "split",
+      "visual_strategy": "two_column_definition",
+      "evidence_needs": ["ev1"],
+      "asset_needs": []
+    },
+    {
+      "slide_id": "s3",
+      "role": "mechanism",
+      "message": "En modo túnel, el paquete original viaja contenido dentro de una nueva envoltura externa.",
+      "variant": "cards-3",
+      "visual_strategy": "layered_concept_cards",
+      "evidence_needs": ["ev2"],
+      "asset_needs": []
+    },
+    {
+      "slide_id": "s4",
+      "role": "comparison",
+      "message": "Antes del encapsulamiento, el paquete se entiende como cabecera original más carga útil.",
+      "variant": "comparison-2col",
+      "visual_strategy": "before_packet_comparison",
+      "evidence_needs": ["ev3"],
+      "asset_needs": []
+    },
+    {
+      "slide_id": "s5",
+      "role": "comparison",
+      "message": "Después del encapsulamiento, una nueva cabecera externa acompaña al paquete original contenido.",
+      "variant": "table",
+      "visual_strategy": "layer_table",
+      "evidence_needs": ["ev4"],
+      "asset_needs": []
+    },
+    {
+      "slide_id": "s6",
+      "role": "process",
+      "message": "El proceso se entiende como una secuencia: identificar, conservar, envolver, transportar y recuperar.",
+      "variant": "timeline",
+      "visual_strategy": "process_bands",
+      "evidence_needs": ["ev5"],
+      "asset_needs": []
+    },
+    {
+      "slide_id": "s7",
+      "role": "mechanism",
+      "message": "El desencapsulamiento invierte la operación: se retira la envoltura y vuelve a quedar disponible el paquete original.",
+      "variant": "split",
+      "visual_strategy": "reverse_operation",
+      "evidence_needs": ["ev6"],
+      "asset_needs": []
+    },
+    {
+      "slide_id": "s8",
+      "role": "implication",
+      "message": "El valor conceptual está en transportar la carga útil como contenido de una nueva estructura externa.",
+      "variant": "cards-3",
+      "visual_strategy": "summary_cards",
+      "evidence_needs": ["ev7"],
+      "asset_needs": []
+    }
+  ],
+  "design_notes": {
+    "style_preset_reason": "midnight-neon refuerza la metáfora de túnel y red sin depender de capturas ni imágenes externas.",
+    "rhythm_break": "La diapositiva 6 usa una línea de proceso para fijar la secuencia completa.",
+    "visual_motif": "Capas, envolturas y flechas de transformación."
+  }
+}
